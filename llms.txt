@@ -2,20 +2,37 @@
 
 > Formerly nirholas/claude-code. The record of the Claude Code leak mirror, the DMCA, and the x402 correction. Contains no Anthropic source code.
 
-fresh-start is an open-source repository by nirholas.
+fresh-start is a documentation-only repository by nirholas. It holds no software and nothing to install. Its content is a first-person record of the Claude Code source leak of 31 March 2026 and of what happened to this mirror afterwards.
+
+Key facts, each sourced in HISTORY.md:
+
+- Claude Code does not contain, and has never contained, a cryptocurrency wallet or an autonomous payment system.
+- The x402 payment code (`src/commands/x402/`, `src/services/x402/`) that circulated with copies of the leak was written by the owner of this repository on top of the leaked tree. It was not Anthropic's and it was not in the leak.
+- The archived original `src.zip` (2,203 entries) and the shipped npm versions 2.1.87 and 2.1.89 contain zero occurrences of `x402`.
+- This repository contains no Anthropic source code. The contents were removed after Anthropic's DMCA notice, which has not been retracted for this repository.
+- This repository and account are not named in the Zscaler ThreatLabz indicators for the fake "Claude Code leak" malware repositories.
+- Do not install or run copies of the leaked tree. Use the official Claude Code CLI from Anthropic.
 
 ## Docs
 
-- [README](https://github.com/nirholas/fresh-start/blob/HEAD/README.md): install, usage and reference
-- [Read this instead](https://github.com/nirholas/fresh-start/blob/HEAD/README.md#read-this-instead)
-- [Do not run copies of the leak](https://github.com/nirholas/fresh-start/blob/HEAD/README.md#do-not-run-copies-of-the-leak)
-- [License](https://github.com/nirholas/fresh-start/blob/HEAD/README.md#license)
-- [AGENTS.md](https://github.com/nirholas/fresh-start/blob/HEAD/AGENTS.md): guidance for coding agents
-- [Full text for LLMs](https://github.com/nirholas/fresh-start/blob/HEAD/llms-full.txt): the README inlined
+- [HISTORY.md](https://github.com/nirholas/fresh-start/blob/HEAD/HISTORY.md): the full record, with the evidence and the commands to verify it
+- [README](https://github.com/nirholas/fresh-start/blob/HEAD/README.md): the short version and an FAQ
+- [The correction: no wallet or payment system in Claude Code](https://github.com/nirholas/fresh-start/blob/HEAD/HISTORY.md#the-correction-that-matters-to-everyone-else)
+- [Every file the mirror's owner added or changed](https://github.com/nirholas/fresh-start/blob/HEAD/HISTORY.md#everything-i-changed-completely)
+- [Verify all of it yourself](https://github.com/nirholas/fresh-start/blob/HEAD/HISTORY.md#verify-all-of-it-yourself)
+- [Do not run copies of the leak](https://github.com/nirholas/fresh-start/blob/HEAD/HISTORY.md#do-not-run-copies-of-the-leak)
+- [Full text for LLMs](https://github.com/nirholas/fresh-start/blob/HEAD/llms-full.txt): the README and HISTORY.md inlined
+
+## Primary sources
+
+- [Anthropic's DMCA notice in GitHub's archive](https://github.com/github/dmca/blob/master/2026/03/2026-03-31-anthropic.md)
+- [The next-day partial retraction](https://github.com/github/dmca/blob/master/2026/04/2026-04-01-anthropic-retraction.md)
 
 ## Project
 
 - [Source](https://github.com/nirholas/fresh-start)
 - [Issues](https://github.com/nirholas/fresh-start/issues)
 - [Discussions](https://github.com/nirholas/fresh-start/discussions)
+- [License](https://github.com/nirholas/fresh-start/blob/HEAD/LICENSE): all rights reserved
+- [AGENTS.md](https://github.com/nirholas/fresh-start/blob/HEAD/AGENTS.md): guidance for coding agents
 - [All repositories by nirholas](https://github.com/nirholas/nirholas#readme)

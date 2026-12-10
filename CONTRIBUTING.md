@@ -1,27 +1,25 @@
 # Contributing to fresh-start
 
-Thanks for helping. Small, focused changes land fastest.
+This repository is a written record, not software. There is nothing to build, install or test.
 
 ## Ways to contribute
 
-- **Report a bug** with the [bug form](https://github.com/nirholas/fresh-start/issues/new?template=bug.yml). Include what you ran, what you expected and the smallest reproduction you can.
-- **Propose a feature** with the [feature form](https://github.com/nirholas/fresh-start/issues/new?template=feature.yml). Describe the problem first, then the change.
-- **Ask a question or share what you built** in [Discussions](https://github.com/nirholas/fresh-start/discussions).
-- **Fix something** with a pull request.
+- **Report a factual error** in [README.md](README.md) or [HISTORY.md](HISTORY.md) by
+  [opening an issue](https://github.com/nirholas/fresh-start/issues/new/choose). Say which sentence is wrong and link the primary source
+  that shows it (an Internet Archive capture, the npm registry, GitHub's DMCA archive, a dated post).
+- **Share what you found** when you diff a copy of the leak against the archived original, in
+  [Discussions](https://github.com/nirholas/fresh-start/discussions).
+- **Fix a typo or a dead link** with a pull request.
 
-## Local setup
+## What will not be accepted
 
-```bash
-git clone https://github.com/nirholas/fresh-start.git
-cd fresh-start
-# follow the setup steps in README.md
-```
+- Anthropic source code, leaked files, or links to copies of them.
+- Rewording of the first-person account. Corrections need a primary source.
 
 ## Pull requests
 
-- One change per pull request, with a test where the change is testable.
-- Describe what changed and why in plain language.
-- Do not add dependencies for something a few lines of code can do.
+- One change per pull request.
+- Describe what changed and why in plain language, and cite the source for any factual change.
 - Security-sensitive reports go through [SECURITY.md](SECURITY.md), not a public issue.
 
 By contributing you agree that your work is licensed under the terms in this repository's LICENSE file.

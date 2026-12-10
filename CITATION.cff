@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: If you use this software, please cite it as below.
+message: If you cite this record, please cite it as below.
 title: "fresh-start"
 abstract: "Formerly nirholas/claude-code. The record of the Claude Code leak mirror, the DMCA, and the x402 correction. Contains no Anthropic source code."
 repository-code: "https://github.com/nirholas/fresh-start"

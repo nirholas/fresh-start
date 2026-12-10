@@ -33,6 +33,70 @@ leak" repositories in circulation in April 2026, documented by Zscaler ThreatLab
 and GhostSocks through a Windows executable. Use the official Claude Code CLI from Anthropic.
 
 
+## FAQ
+
+Every answer below is taken from [HISTORY.md](HISTORY.md), which has the evidence and the commands to
+check it.
+
+### Does Claude Code contain a cryptocurrency wallet or an x402 payment system?
+
+No. Claude Code does not contain, and has never contained, a cryptocurrency wallet or an autonomous
+payment system. The x402 payment code that circulated with copies of the leak was mine. I wrote it. It
+was not Anthropic's, it was not a hidden feature, and it was not in the leak. See
+[The correction that matters to everyone else](HISTORY.md#the-correction-that-matters-to-everyone-else).
+
+### Are `/x402 setup`, `/x402 enable` and `/x402 set-limit` undocumented Anthropic features?
+
+No. Those commands come from my working copy of the tree at `src/commands/x402/`, not from Anthropic.
+The archived original `src.zip` of 31 March 2026 contains 2,203 entries and zero occurrences of the
+string `x402`. Versions 2.1.87 and 2.1.89 of `@anthropic-ai/claude-code`, which bracket the pulled
+2.1.88, contain zero occurrences as well.
+
+### Is the Claude Code source code in this repository?
+
+No. This repository contains no Anthropic source code, and it will not. The contents were removed
+after Anthropic's DMCA notice, and that notice has not been retracted.
+
+### Why does `github.com/nirholas/claude-code` open this repository?
+
+It is the same repository object under a new name, so the old address redirects here.
+
+### What was the Claude Code leak of 31 March 2026?
+
+Version 2.1.88 of the `@anthropic-ai/claude-code` npm package shipped with a 59.8 MB source map that
+pointed at a public bucket holding the unobfuscated TypeScript source: roughly 512,000 lines across
+about 2,200 files. Anthropic described it as "a release packaging issue caused by human error, not a
+security breach." See [The leak](HISTORY.md#the-leak).
+
+### What did the DMCA notice cover?
+
+GitHub processed Anthropic's notice against the whole fork network, 8,100 repositories. Anthropic
+retracted the network-wide portion the next day and everything else was restored. The notice against
+this repository was not retracted. Both documents are in GitHub's public archive:
+[the notice](https://github.com/github/dmca/blob/master/2026/03/2026-03-31-anthropic.md) and
+[the partial retraction](https://github.com/github/dmca/blob/master/2026/04/2026-04-01-anthropic-retraction.md).
+
+### Was this repository part of the "Claude Code leak" malware campaign?
+
+No. Zscaler ThreatLabz published the indicators of compromise for that campaign. They name the
+repositories `leaked-claude-code/leaked-claude-code` and `my3jie/leaked-claude-code` and the publisher
+account `idbzoomh1`. This account is named in none of it. There were no binaries, no releases and no
+installers here, only TypeScript in a git tree. See
+[This repository was never the malware campaign](HISTORY.md#this-repository-was-never-the-malware-campaign).
+
+### How do I check a copy of the leak I already hold?
+
+Run `grep -r x402 src/`. It is the only durable test: directory counts have decayed, because clean
+forks that are still maintained have since added directories of their own. The full list of files I
+added and changed is in [Everything I changed, completely](HISTORY.md#everything-i-changed-completely).
+
+### Is it safe to install or run a copy of the leaked code?
+
+No. The leaked tree imports internal packages that do not exist on the public npm registry, and
+squatters publish malicious packages under exactly those names, so installing dependencies from any
+copy can execute arbitrary code on your machine. Use the official Claude Code CLI from Anthropic.
+
+
 ## License
 
 All rights reserved. See [LICENSE](LICENSE).
@@ -45,7 +109,7 @@ Know someone who would use it? [Post on X](https://twitter.com/intent/tweet?text
 
 ## Built for AI agents too
 
-Coding agents and LLM tooling can read this repo directly: [AGENTS.md](./AGENTS.md), [llms.txt](./llms.txt), [llms-full.txt](./llms-full.txt). Point an agent at `https://github.com/nirholas/fresh-start` and it has the context it needs.
+Coding agents and LLM tooling can read this repo directly: [AGENTS.md](./AGENTS.md), [llms.txt](./llms.txt), and [llms-full.txt](./llms-full.txt), which inlines this README and the full [HISTORY.md](./HISTORY.md) record in one file.
 
 ## More from the same author
 
